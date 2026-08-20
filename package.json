@@ -1,0 +1,19 @@
+{
+  "name": "parabank-e2e-test",
+  "version": "1.0.0",
+  "description": "Playwright E2E Tests with Ai Capabilities incl MCP",
+  "keywords": [
+    "parabank",
+    "parabank-e2e-tests",
+    "parabank-mcp"
+  ],
+  "license": "ISC",
+  "author": "Cope Automation",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {},
+  "devDependencies": {
+    "@playwright/test": "^1.62.1",
+    "@types/node": "^26.2.0"
+  }
+}
